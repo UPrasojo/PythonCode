@@ -130,4 +130,5 @@ This is one of the method to use this code:
 -See the request_tmpl.txt and copy paste http request from burpsuite into that file, make sure OTP numbers are between § mark in that file
 -Run the code as below:
  python pybruteotp4.py --request-tmpl request_tmpl.txt --confirm-authorized --continue-on-success --preserve-method-on-redirects --follow-redirects
+-That command will result in CSV file of bruteforced OTP number
 -Check the CSV file and find unique value in "Length" column, everything will be 10181 except the correct OTP which will have different length as response
